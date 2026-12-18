@@ -43,7 +43,7 @@ The baseline used Paper 1.21.11 build 132, BetterModel 2.0.1, WorldEdit 7.4.2 an
 
 1. Back up the test world, configs and plugin versions. Stop the test server before replacing files. Install only one RustfallCore JAR.
 2. For a blank world, start with the bundled defaults. For the matching Rustfall map, review `config/RustfallCore/config.example.yml` against `plugins/RustfallCore/config.yml`. The example omits player preferences and starts with automatic matches and admin weapon testing disabled. It contains map coordinates, spawn IDs, item serials and breach world IDs. Check these against your copy of the world.
-3. Review `config/worldguard-regions.example.yml` against `plugins/WorldGuard/worlds/world/regions.yml`. Preserve local region ownership. Recreate NPCs and shops on the test server as needed.
+3. Review `config/worldguard-regions.example.yml` against `plugins/WorldGuard/worlds/world/regions.yml`. Preserve local region ownership. Recreate NPCs and shops on the test server as needed. Use `config/shop-recipes.example.yml` to review the eight admin shops and 139 trades. Apply changes through the Shopkeepers editor. This catalog omits NPC bindings and is not a save file. Merge `config/WeaponsUltimate.overrides.yml` into the default WeaponsUltimate configuration if you use that plugin.
 4. Follow the pack steps below and restart. Check the console and `/rustfall help`. Test both teams, a respawn, the 15-minute grace period, PvP, enemy movement and drops, generators, traders, both prerequisite objectives, the final unlock and both Guardian phases.
 
 ## Build the player resource pack

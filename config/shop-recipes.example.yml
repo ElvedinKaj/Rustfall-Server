@@ -1,0 +1,2084 @@
+# Reference for balance reviews. Apply changes in the Shopkeepers editor on staging.
+data-version: 4|2|4671
+shops:
+  - name: '&a&lMedical Supplies'
+    recipes:
+      '1':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:bread
+          count: 10
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 1
+      '2':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:cooked_beef
+          count: 10
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+      '3':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:milk_bucket
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+      '4':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:potion
+          count: 1
+          components:
+            minecraft:potion_contents: '{potion:"minecraft:healing"}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 5
+      '5':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:potion
+          count: 1
+          components:
+            minecraft:potion_contents: '{potion:"minecraft:strong_healing"}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 8
+      '6':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:splash_potion
+          count: 1
+          components:
+            minecraft:potion_contents: '{potion:"minecraft:strong_healing"}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 10
+      '7':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:potion
+          count: 1
+          components:
+            minecraft:potion_contents: '{potion:"minecraft:regeneration"}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 6
+      '8':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:potion
+          count: 1
+          components:
+            minecraft:potion_contents: '{potion:"minecraft:strong_regeneration"}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 10
+      '9':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:potion
+          count: 1
+          components:
+            minecraft:potion_contents: '{potion:"minecraft:fire_resistance"}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 6
+      '10':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:potion
+          count: 1
+          components:
+            minecraft:potion_contents: '{potion:"minecraft:swiftness"}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 8
+      '11':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:golden_apple
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 16
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '12':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_golden_apple
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 32
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 4
+  - name: '&7&lArmorer'
+    recipes:
+      '1':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:golden_helmet
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+      '2':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:golden_chestplate
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+      '3':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:golden_leggings
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+      '4':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:golden_boots
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 1
+      '5':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_helmet
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+      '6':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_chestplate
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 4
+      '7':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_leggings
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 4
+      '8':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_boots
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+      '9':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:diamond_helmet
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 5
+      '10':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:diamond_chestplate
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 8
+      '11':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:diamond_leggings
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 7
+      '12':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:diamond_boots
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 4
+      '13':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:netherite_helmet
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 6
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '14':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:netherite_chestplate
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 10
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '15':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:netherite_leggings
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 9
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '16':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:netherite_boots
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 4
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '17':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:shield
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 6
+      '18':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_sword
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Quenched
+              in magma, never cooled down.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Searing
+              Cut ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Sets
+              the target ablaze and burns deeper the longer it lasts."}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Pyre
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              kill"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"The
+              corpse bursts and ignites everyone nearby."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"8s"}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Falling
+              Ember ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"Right
+              click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Calls
+              a meteor down on the enemy you are looking at."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"18s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"Emberlash",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:fire_aspect":1,"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"emberlash"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 12
+      '19':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_sword
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Nobody
+              sees the second strike.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Fang
+              Strike ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Every
+              fourth hit lands with far more force."}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Shadowstep
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"Sneak
+              + right click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Appears
+              behind your target and cuts its abilities off."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"20s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Wraithfang",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:sharpness":1,"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_model_data: '{floats:[1011.0f]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"wraithfang"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 12
+      '20':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:golden_sword
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"The
+              venom does the work for you.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Venom
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Poison
+              builds up with every hit you land."}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Venom
+              Bloom ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              kill"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"The
+              body bursts into a cloud that poisons everyone close."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"10s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"Serpent''s
+              Kiss",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:sharpness":1,"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"serpents-kiss"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 12
+      '21':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_sword
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"It
+              drinks first and asks later.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Siphon
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Turns
+              a third of the damage you deal into health."}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Backlash
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"When
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"For
+              five seconds half of the damage you take goes back."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"22s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Siphon
+              Blade",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:sharpness":2,"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_model_data: '{floats:[1007.0f]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"siphonblade"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 18
+      '22':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:diamond_sword
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"The
+              cold stays long after the cut.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Deep
+              Chill ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Stacks
+              slowness and freezes the target a little more with every hit."}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Glacial
+              Prison ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"Right
+              click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Locks
+              every enemy around you in place for two seconds."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"15s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Frostbite",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:sharpness":2,"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"frostbite"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 18
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '23':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:diamond_axe
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Armour
+              is only a suggestion.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Sunder
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Wrecks
+              the armour of your target and sometimes their grip."}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Seismic
+              Slam ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"Right
+              click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"A
+              shockwave rolls outwards and pins everyone it catches."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"17s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Titanbreaker",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:efficiency":2,"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"titanbreaker"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 18
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '24':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:diamond_sword
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Fast
+              enough that the wind follows late.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Tailwind
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Every
+              hit pushes the enemy back and speeds you up."}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Gale
+              Dash ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"Right
+              click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Dashes
+              forward and cuts everything on the way."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"8s"}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Updraft
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"Sneak
+              + right click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Rides
+              a gust upwards and drifts back down."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"12s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Gale
+              Edge",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:sharpness":2,"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_model_data: '{floats:[1015.0f]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"gale-edge"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 18
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '25':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:bow
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"One
+              arrow leaves, three arrive.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Triple
+              Gale ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              shot"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Splits
+              the shot into three arrows and leaves a trail of wind."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"1s"}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Burst
+              Arrow ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              projectile hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"The
+              arrow bursts on impact and pushes everything away."}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"blue",italic:0b,obfuscated:0b,strikethrough:0b,text:"Tempest",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:power":2,"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"tempestbow"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 18
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '26':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:crossbow
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Loaded
+              with a piece of the sun.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Flare
+              Volley ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              shot"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Fires
+              a fan of burning bolts."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"4s"}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Flashburn
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              projectile hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"The
+              bolt detonates in a blinding flash."}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"Sunflare",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:quick_charge":1,"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"sunflare"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 21
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '27':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:trident
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Throw
+              it, then follow it.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Seeking
+              Throw ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              shot"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"The
+              trident steers itself towards the closest enemy."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"2s"}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Rift
+              Pull ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              projectile hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Pulls
+              you to where the trident landed."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"6s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"dark_aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Riftpiercer",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:loyalty":2,"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"riftpiercer"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 30
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '28':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:mace
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"The
+              lower your health, the louder it hits.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Desperate
+              Might ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Adds
+              damage for every heart you are missing."}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Skyward
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"Right
+              click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Launches
+              you up and lets you land softly."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"10s"}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Ground
+              Zero ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"Sneak
+              + right click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Slams
+              down and sends a wave through everything close by."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"14s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"Thunderhoof",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"thunderhoof"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 36
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '29':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:netherite_hoe
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"A
+              scythe that collects more than lives.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Rot
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Opens
+              a wound that keeps draining life."}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Grave
+              Tribute ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"|
+              "},{color:"gray",italic:0b,text:"On kill"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Every
+              kill hands you a shield of absorption hearts."}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Soul
+              Harvest ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"|
+              "},{color:"gray",italic:0b,text:"Right click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Rips
+              life out of everything around you and keeps it."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"16s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"dark_green",italic:0b,obfuscated:0b,strikethrough:0b,text:"Gravewalker",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"gravewalker"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 36
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '30':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:netherite_axe
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Every
+              swing drags the weather along.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Arc
+              Chain ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"The
+              hit jumps to three nearby enemies."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"6s"}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Thunderclap
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"Right
+              click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Slams
+              the ground and throws everything around you into the air."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"12s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Stormbreaker",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:sharpness":2,"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"stormbreaker"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 30
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '31':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:netherite_sword
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"A
+              blade that remembers the space between worlds.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Void
+              Mark ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Brands
+              the target, everything you hit after that bites deeper."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"4s"}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Collapse
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              kill"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"The
+              dead leave a singularity behind that drags their allies in."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"14s"}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Rift
+              Step ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"Sneak
+              + right click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Steps
+              through the rift and lands seven blocks ahead."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"9s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Voidreaper",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:sharpness":3,"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"voidreaper"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 36
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '32':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:netherite_sword
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"It
+              takes the magic out of a fight.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Nullify
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"On
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Strips
+              the buffs off your target and locks their abilities."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"7s"}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Cleanse
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"When
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Shakes
+              off everything that was put on you."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"18s"}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Null
+              Field ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"Right
+              click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Opens
+              a field that blinds and silences everyone around you."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"20s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Nullblade",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"nullblade"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 36
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '33':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:shield
+          count: 1
+          components:
+            minecraft:lore: '[{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"A
+              wall you can carry.",underlined:0b}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Repel
+              ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"When
+              hit"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Throws
+              your attacker off you."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"6s"}],text:""},"",{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Aegis
+              Dome ",underlined:0b},{bold:0b,color:"dark_gray",italic:0b,text:"| "},{color:"gray",italic:0b,text:"Right
+              click"}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"gray",italic:0b,text:"Raises
+              a dome that pushes attackers out for five seconds."}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"  ",underlined:0b},{color:"dark_gray",italic:0b,text:"Cooldown:
+              "},{color:"gray",italic:0b,text:"25s"}],text:""}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Bulwark",underlined:0b}],text:""}'
+            minecraft:enchantments: '{"minecraft:unbreaking":3}'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"weaponsultimate:weapon-id":"bulwark"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 36
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+  - name: '&b&lMineral Exchange'
+    recipes:
+      '1':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 16
+      '2':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 12
+        item1:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '3':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+        item1:
+          DataVersion: 4671
+          id: minecraft:gold_ingot
+          count: 4
+      '4':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:gold_ingot
+          count: 4
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+      '5':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:gold_ingot
+          count: 32
+      '6':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+        item1:
+          DataVersion: 4671
+          id: minecraft:coal
+          count: 8
+      '7':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:coal
+          count: 8
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+      '8':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:copper_ingot
+          count: 8
+      '9':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:copper_ingot
+          count: 8
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+      '10':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+        item1:
+          DataVersion: 4671
+          id: minecraft:redstone
+          count: 8
+      '11':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:redstone
+          count: 8
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+      '12':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+        item1:
+          DataVersion: 4671
+          id: minecraft:lapis_lazuli
+          count: 8
+      '13':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:lapis_lazuli
+          count: 8
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 4
+      '14':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:diamond
+          count: 1
+      '15':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:diamond
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 2
+      '16':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:gold_ingot
+          count: 20
+        item1:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+  - name: '&5&lSalvage Exchange'
+    recipes:
+      '1':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:rotten_flesh
+          count: 12
+      '2':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:rotten_flesh
+          count: 12
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+      '3':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:bone
+          count: 8
+      '4':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:bone
+          count: 8
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+      '5':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:string
+          count: 6
+      '6':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:string
+          count: 6
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+      '7':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+        item1:
+          DataVersion: 4671
+          id: minecraft:gunpowder
+          count: 4
+      '8':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:gunpowder
+          count: 4
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+      '9':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+        item1:
+          DataVersion: 4671
+          id: minecraft:spider_eye
+          count: 4
+      '10':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:spider_eye
+          count: 4
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+      '11':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+        item1:
+          DataVersion: 4671
+          id: minecraft:ender_pearl
+          count: 2
+      '12':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:ender_pearl
+          count: 2
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 5
+      '13':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:gunpowder
+          count: 32
+      '14':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:spider_eye
+          count: 32
+      '15':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:ender_pearl
+          count: 12
+  - name: '&c&lExplosives & Equipment'
+    recipes:
+      '1':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/dynamite"'
+            minecraft:lore: '["Single-use breach equipment","Right-click marked iron
+              bars","Only designated fences; 4-second fuse"]'
+            minecraft:max_stack_size: '4'
+            minecraft:custom_name: '"Dynamite"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_breach_charge":1b}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 18
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 2
+      '2':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:carrot_on_a_stick
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/rpg7"'
+            minecraft:lore: '[{color:"gold",italic:0b,text:"RUSTFALL  /  WEAPON STATS"},{color:"gray",extra:[{color:"white",text:"0
+              / 1"}],italic:0b,text:"Loaded: "},{color:"gray",extra:[{color:"white",text:"Anti-personnel
+              warhead"}],italic:0b,text:"Ammo: "},{color:"gray",extra:[{color:"aqua",text:"Single
+              shot"}],italic:0b,text:"Fire mode: "},"",{color:"gray",extra:[{color:"red",text:"60
+              HP (area)"}],italic:0b,text:"Base damage: "},{color:"gray",extra:[{color:"green",text:"Until
+              impact*"}],italic:0b,text:"Effective range: "},{color:"gray",extra:[{color:"green",text:"Straight
+              flight"}],italic:0b,text:"Accuracy: "},{color:"gray",extra:[{color:"white",text:"1
+              shots/s max*"}],italic:0b,text:"Fire rate: "},{color:"gray",extra:[{color:"white",text:"6
+              s"}],italic:0b,text:"Reload time: "},{color:"dark_gray",italic:0b,text:"No
+              damage falloff"},{color:"dark_gray",italic:0b,text:"*Rate is cooldown
+              limit; input may be slower."},{color:"dark_gray",italic:0b,text:"*Flight
+              limited by loaded world and lifetime."}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '"RPG-7"'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_gun":"rpg7","rustfallcore:arsenal_rounds":0,"rustfallcore:arsenal_serial":"0f3a9807-bb04-4f8c-ba91-3971239dd24f"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 54
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 7
+      '3':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:ammo/warhead"'
+            minecraft:max_stack_size: '8'
+            minecraft:custom_name: '"Anti-personnel warhead"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_ammo":"warhead"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 26
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 2
+      '4':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:water_bucket
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+      '5':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:flint_and_steel
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+      '6':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:compass
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+      '7':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:spyglass
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+      '8':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:tnt
+          count: 3
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 5
+        item2:
+          DataVersion: 4671
+          id: minecraft:coal
+          count: 5
+      '9':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:lava_bucket
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 1
+        item2:
+          DataVersion: 4671
+          id: minecraft:gold_ingot
+          count: 2
+      '10':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:ender_chest
+          count: 1
+        item1:
+          DataVersion: 4671
+          id: minecraft:diamond
+          count: 2
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 4
+      '11':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 4
+          components:
+            minecraft:item_model: '"rustfall:weapon/m18"'
+            minecraft:lore: '["RUSTFALL / THROWABLE","Right-click to throw; bounces
+              on blocks","Fuse: 2.0 seconds from throw","25 seconds full violet smoke;
+              no damage"]'
+            minecraft:max_stack_size: '4'
+            minecraft:custom_name: '"M18 Violet Smoke Grenade"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_throwable":"m18"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 28
+        item2:
+          DataVersion: 4671
+          id: minecraft:gunpowder
+          count: 4
+      '12':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/m18"'
+            minecraft:lore: '["RUSTFALL / THROWABLE","Right-click to throw; bounces
+              on blocks","Fuse: 2.0 seconds from throw","25 seconds full violet smoke;
+              no damage"]'
+            minecraft:max_stack_size: '4'
+            minecraft:custom_name: '"M18 Violet Smoke Grenade"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_throwable":"m18"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 8
+        item2:
+          DataVersion: 4671
+          id: minecraft:gunpowder
+          count: 1
+      '13':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 4
+          components:
+            minecraft:item_model: '"rustfall:weapon/m67"'
+            minecraft:lore: '["RUSTFALL / THROWABLE","Right-click to throw; bounces
+              on blocks","Fuse: 5.0 seconds from throw","Up to 28 HP; cover blocks damage"]'
+            minecraft:max_stack_size: '4'
+            minecraft:custom_name: '"M67 Frag Grenade"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_throwable":"m67"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 40
+        item2:
+          DataVersion: 4671
+          id: minecraft:gunpowder
+          count: 4
+      '14':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/m67"'
+            minecraft:lore: '["RUSTFALL / THROWABLE","Right-click to throw; bounces
+              on blocks","Fuse: 5.0 seconds from throw","Up to 28 HP; cover blocks damage"]'
+            minecraft:max_stack_size: '4'
+            minecraft:custom_name: '"M67 Frag Grenade"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_throwable":"m67"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 12
+        item2:
+          DataVersion: 4671
+          id: minecraft:gunpowder
+          count: 1
+      '15':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:prismarine_shard
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:equipment/bubble_shield"'
+            minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Throwable
+              defensive field",underlined:0b}],text:""},{extra:[{bold:0b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"3
+              block radius ",underlined:0b},{color:"dark_gray",italic:0b,text:"• "},{color:"aqua",italic:0b,text:"15
+              seconds"}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Team
+              access only. Blocks incoming damage.",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"No
+              offensive attacks while inside.",underlined:0b}],text:""},{extra:[{bold:0b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"Right-click
+              to throw ",underlined:0b},{color:"dark_gray",italic:0b,text:"• "},{color:"gray",italic:0b,text:"Single
+              use"}],text:""},{extra:[{bold:0b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"Sneak
+              + right-click to deploy at your feet",underlined:0b}],text:""}]'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Bubble
+              Shield",underlined:0b}],text:""}'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfall:bubble_shield":1b}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 6
+        item2:
+          DataVersion: 4671
+          id: minecraft:gunpowder
+          count: 2
+      '16':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:prismarine_shard
+          count: 3
+          components:
+            minecraft:item_model: '"rustfall:equipment/bubble_shield"'
+            minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Throwable
+              defensive field",underlined:0b}],text:""},{extra:[{bold:0b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"3
+              block radius ",underlined:0b},{color:"dark_gray",italic:0b,text:"• "},{color:"aqua",italic:0b,text:"15
+              seconds"}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Team
+              access only. Blocks incoming damage.",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"No
+              offensive attacks while inside.",underlined:0b}],text:""},{extra:[{bold:0b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"Right-click
+              to throw ",underlined:0b},{color:"dark_gray",italic:0b,text:"• "},{color:"gray",italic:0b,text:"Single
+              use"}],text:""},{extra:[{bold:0b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"Sneak
+              + right-click to deploy at your feet",underlined:0b}],text:""}]'
+            minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Bubble
+              Shield",underlined:0b}],text:""}'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfall:bubble_shield":1b}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 14
+        item2:
+          DataVersion: 4671
+          id: minecraft:gunpowder
+          count: 5
+      '17':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:slime_block
+          count: 3
+        item1:
+          DataVersion: 4671
+          id: minecraft:gold_ingot
+          count: 4
+  - name: '&f&lGunsmith'
+    recipes:
+      '1':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:carrot_on_a_stick
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/glock17"'
+            minecraft:unbreakable: '{}'
+            minecraft:lore: '[{color:"gold",italic:0b,text:"RUSTFALL  /  WEAPON STATS"},{color:"gray",extra:[{color:"white",text:"0
+              / 17"}],italic:0b,text:"Loaded: "},{color:"gray",extra:[{color:"white",text:"9mm"}],italic:0b,text:"Ammo:
+              "},{color:"gray",extra:[{color:"aqua",text:"Semi-auto"}],italic:0b,text:"Fire
+              mode: "},"",{color:"gray",extra:[{color:"red",text:"4 HP"}],italic:0b,text:"Base
+              damage: "},{color:"gray",extra:[{color:"green",text:"40 blocks"}],italic:0b,text:"Effective
+              range: "},{color:"gray",extra:[{color:"green",text:"Moderate"}],italic:0b,text:"Accuracy:
+              "},{color:"gray",extra:[{color:"white",text:"20 shots/s max*"}],italic:0b,text:"Fire
+              rate: "},{color:"gray",extra:[{color:"white",text:"1.5 s"}],italic:0b,text:"Reload
+              time: "},{color:"dark_gray",italic:0b,text:"Full damage nearby; 65% at
+              listed range"},{color:"dark_gray",italic:0b,text:"*Rate is cooldown limit;
+              input may be slower."}]'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_name: '"Glock 17"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_gun":"glock17","rustfallcore:arsenal_rounds":0,"rustfallcore:arsenal_serial":"b4cc4a12-afda-4c21-b95b-3696f7271054"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 14
+      '2':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:carrot_on_a_stick
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/akm"'
+            minecraft:unbreakable: '{}'
+            minecraft:lore: '[{color:"gold",italic:0b,text:"RUSTFALL  /  WEAPON STATS"},{color:"gray",extra:[{color:"white",text:"0
+              / 30"}],italic:0b,text:"Loaded: "},{color:"gray",extra:[{color:"white",text:"7.62×39"}],italic:0b,text:"Ammo:
+              "},{color:"gray",extra:[{color:"aqua",text:"Automatic"}],italic:0b,text:"Fire
+              mode: "},"",{color:"gray",extra:[{color:"red",text:"7 HP"}],italic:0b,text:"Base
+              damage: "},{color:"gray",extra:[{color:"green",text:"64 blocks"}],italic:0b,text:"Effective
+              range: "},{color:"gray",extra:[{color:"green",text:"Moderate"}],italic:0b,text:"Accuracy:
+              "},{color:"gray",extra:[{color:"white",text:"5 shots/s max*"}],italic:0b,text:"Fire
+              rate: "},{color:"gray",extra:[{color:"white",text:"2.8 s"}],italic:0b,text:"Reload
+              time: "},{color:"dark_gray",italic:0b,text:"Full damage nearby; 65% at
+              listed range"},{color:"dark_gray",italic:0b,text:"*Rate is cooldown limit;
+              input may be slower."}]'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_name: '"AKM"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_gun":"akm","rustfallcore:arsenal_rounds":0,"rustfallcore:arsenal_serial":"dc12009f-3df0-40e3-b19d-85970f0c3f14"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 36
+      '3':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:carrot_on_a_stick
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/m1014"'
+            minecraft:unbreakable: '{}'
+            minecraft:lore: '[{color:"gold",italic:0b,text:"RUSTFALL  /  WEAPON STATS"},{color:"gray",extra:[{color:"white",text:"0
+              / 7"}],italic:0b,text:"Loaded: "},{color:"gray",extra:[{color:"white",text:"12
+              Gauge Shells"}],italic:0b,text:"Ammo: "},{color:"gray",extra:[{color:"aqua",text:"Semi-auto"}],italic:0b,text:"Fire
+              mode: "},"",{color:"gray",extra:[{color:"red",text:"2.5 HP × 8 pellets"}],italic:0b,text:"Base
+              damage: "},{color:"gray",extra:[{color:"red",text:"20 HP"}],italic:0b,text:"Maximum
+              per shot: "},{color:"gray",extra:[{color:"green",text:"32 blocks"}],italic:0b,text:"Effective
+              range: "},{color:"gray",extra:[{color:"green",text:"Wide pellet spread"}],italic:0b,text:"Accuracy:
+              "},{color:"gray",extra:[{color:"white",text:"2.5 shots/s max*"}],italic:0b,text:"Fire
+              rate: "},{color:"gray",extra:[{color:"white",text:"3.5 s"}],italic:0b,text:"Reload
+              time: "},{color:"dark_gray",italic:0b,text:"Fewer pellets connect at distance."},{color:"dark_gray",italic:0b,text:"*Rate
+              is cooldown limit; input may be slower."}]'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_name: '"M1014"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_gun":"m1014","rustfallcore:arsenal_rounds":0,"rustfallcore:arsenal_serial":"0ee13a7a-08f6-4a14-96ac-32ea767cf0ec"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 32
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 8
+      '4':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:carrot_on_a_stick
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/famas"'
+            minecraft:unbreakable: '{}'
+            minecraft:lore: '[{color:"gold",italic:0b,text:"RUSTFALL  /  WEAPON STATS"},{color:"gray",extra:[{color:"white",text:"0
+              / 25"}],italic:0b,text:"Loaded: "},{color:"gray",extra:[{color:"white",text:"5.56"}],italic:0b,text:"Ammo:
+              "},{color:"gray",extra:[{color:"aqua",text:"Automatic"}],italic:0b,text:"Fire
+              mode: "},"",{color:"gray",extra:[{color:"red",text:"4.5 HP"}],italic:0b,text:"Base
+              damage: "},{color:"gray",extra:[{color:"green",text:"92 blocks"}],italic:0b,text:"Effective
+              range: "},{color:"gray",extra:[{color:"green",text:"High"}],italic:0b,text:"Accuracy:
+              "},{color:"gray",extra:[{color:"white",text:"10 shots/s max*"}],italic:0b,text:"Fire
+              rate: "},{color:"gray",extra:[{color:"white",text:"2.5 s"}],italic:0b,text:"Reload
+              time: "},{color:"dark_gray",italic:0b,text:"Full damage nearby; 65% at
+              listed range"},{color:"dark_gray",italic:0b,text:"*Rate is cooldown limit;
+              input may be slower."}]'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_name: '"FAMAS"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_gun":"famas","rustfallcore:arsenal_rounds":0,"rustfallcore:arsenal_serial":"8e50bfdd-1124-4944-b70f-ea48924080ba"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 43
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '5':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:carrot_on_a_stick
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/g36"'
+            minecraft:unbreakable: '{}'
+            minecraft:lore: '[{color:"gold",italic:0b,text:"RUSTFALL  /  WEAPON STATS"},{color:"gray",extra:[{color:"white",text:"0
+              / 30"}],italic:0b,text:"Loaded: "},{color:"gray",extra:[{color:"white",text:"5.56"}],italic:0b,text:"Ammo:
+              "},{color:"gray",extra:[{color:"aqua",text:"Automatic"}],italic:0b,text:"Fire
+              mode: "},"",{color:"gray",extra:[{color:"red",text:"5 HP"}],italic:0b,text:"Base
+              damage: "},{color:"gray",extra:[{color:"green",text:"108 blocks"}],italic:0b,text:"Effective
+              range: "},{color:"gray",extra:[{color:"green",text:"Very high"}],italic:0b,text:"Accuracy:
+              "},{color:"gray",extra:[{color:"white",text:"6.67 shots/s max*"}],italic:0b,text:"Fire
+              rate: "},{color:"gray",extra:[{color:"white",text:"2.4 s"}],italic:0b,text:"Reload
+              time: "},{color:"dark_gray",italic:0b,text:"Full damage nearby; 65% at
+              listed range"},{color:"dark_gray",italic:0b,text:"*Rate is cooldown limit;
+              input may be slower."}]'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_name: '"G36"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_gun":"g36","rustfallcore:arsenal_rounds":0,"rustfallcore:arsenal_serial":"c6fab3fc-55cf-493d-9749-057a8966a22a"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 50
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '6':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:carrot_on_a_stick
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/m4a1"'
+            minecraft:unbreakable: '{}'
+            minecraft:lore: '[{color:"gold",italic:0b,text:"RUSTFALL  /  WEAPON STATS"},{color:"gray",extra:[{color:"white",text:"0
+              / 30"}],italic:0b,text:"Loaded: "},{color:"gray",extra:[{color:"white",text:"5.56"}],italic:0b,text:"Ammo:
+              "},{color:"gray",extra:[{color:"aqua",text:"Automatic"}],italic:0b,text:"Fire
+              mode: "},"",{color:"gray",extra:[{color:"red",text:"5.5 HP"}],italic:0b,text:"Base
+              damage: "},{color:"gray",extra:[{color:"green",text:"128 blocks"}],italic:0b,text:"Effective
+              range: "},{color:"gray",extra:[{color:"green",text:"High"}],italic:0b,text:"Accuracy:
+              "},{color:"gray",extra:[{color:"white",text:"6.67 shots/s max*"}],italic:0b,text:"Fire
+              rate: "},{color:"gray",extra:[{color:"white",text:"2.2 s"}],italic:0b,text:"Reload
+              time: "},{color:"dark_gray",italic:0b,text:"Full damage nearby; 65% at
+              listed range"},{color:"dark_gray",italic:0b,text:"*Rate is cooldown limit;
+              input may be slower."}]'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_name: '"M4A1"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_gun":"m4a1","rustfallcore:arsenal_rounds":0,"rustfallcore:arsenal_serial":"3efa30b8-e440-40c8-bd5a-b7979d29761f"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 58
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '7':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:carrot_on_a_stick
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/m1a"'
+            minecraft:lore: '[{color:"gold",italic:0b,text:"RUSTFALL  /  WEAPON STATS"},{color:"gray",extra:[{color:"white",text:"0
+              / 20"}],italic:0b,text:"Loaded: "},{color:"gray",extra:[{color:"white",text:"7.62×51"}],italic:0b,text:"Ammo:
+              "},{color:"gray",extra:[{color:"aqua",text:"Semi-auto"}],italic:0b,text:"Fire
+              mode: "},"",{color:"gray",extra:[{color:"red",text:"11 HP"}],italic:0b,text:"Base
+              damage: "},{color:"gray",extra:[{color:"green",text:"200 blocks"}],italic:0b,text:"Effective
+              range: "},{color:"gray",extra:[{color:"green",text:"Very high"}],italic:0b,text:"Accuracy:
+              "},{color:"gray",extra:[{color:"white",text:"2 shots/s max*"}],italic:0b,text:"Fire
+              rate: "},{color:"gray",extra:[{color:"white",text:"3 s"}],italic:0b,text:"Reload
+              time: "},{color:"dark_gray",italic:0b,text:"Full damage nearby; 65% at
+              listed range"},{color:"dark_gray",italic:0b,text:"*Rate is cooldown limit;
+              input may be slower."}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '"M1A"'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_gun":"m1a","rustfallcore:arsenal_rounds":0,"rustfallcore:arsenal_serial":"883dfcde-e14b-4f52-b4ea-c3104dd56ff6"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 56
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '8':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:carrot_on_a_stick
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/svd"'
+            minecraft:lore: '[{color:"gold",italic:0b,text:"RUSTFALL  /  WEAPON STATS"},{color:"gray",extra:[{color:"white",text:"0
+              / 10"}],italic:0b,text:"Loaded: "},{color:"gray",extra:[{color:"white",text:"7.62×51"}],italic:0b,text:"Ammo:
+              "},{color:"gray",extra:[{color:"aqua",text:"Semi-auto"}],italic:0b,text:"Fire
+              mode: "},"",{color:"gray",extra:[{color:"red",text:"16 HP"}],italic:0b,text:"Base
+              damage: "},{color:"gray",extra:[{color:"green",text:"170 blocks"}],italic:0b,text:"Effective
+              range: "},{color:"gray",extra:[{color:"green",text:"Very high"}],italic:0b,text:"Accuracy:
+              "},{color:"gray",extra:[{color:"white",text:"1 shots/s max*"}],italic:0b,text:"Fire
+              rate: "},{color:"gray",extra:[{color:"white",text:"3.5 s"}],italic:0b,text:"Reload
+              time: "},{color:"dark_gray",italic:0b,text:"Full damage nearby; 65% at
+              listed range"},{color:"dark_gray",italic:0b,text:"*Rate is cooldown limit;
+              input may be slower."}]'
+            minecraft:unbreakable: '{}'
+            minecraft:custom_name: '"SVD Dragunov"'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_gun":"svd","rustfallcore:arsenal_rounds":0,"rustfallcore:arsenal_serial":"f329fe9c-1c71-4c44-a13b-315b99ef8510"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 56
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 2
+      '9':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:carrot_on_a_stick
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/scar17"'
+            minecraft:unbreakable: '{}'
+            minecraft:lore: '[{color:"gold",italic:0b,text:"RUSTFALL  /  WEAPON STATS"},{color:"gray",extra:[{color:"white",text:"0
+              / 20"}],italic:0b,text:"Loaded: "},{color:"gray",extra:[{color:"white",text:"7.62×51"}],italic:0b,text:"Ammo:
+              "},{color:"gray",extra:[{color:"aqua",text:"Semi-auto"}],italic:0b,text:"Fire
+              mode: "},"",{color:"gray",extra:[{color:"red",text:"8 HP"}],italic:0b,text:"Base
+              damage: "},{color:"gray",extra:[{color:"green",text:"180 blocks"}],italic:0b,text:"Effective
+              range: "},{color:"gray",extra:[{color:"green",text:"High"}],italic:0b,text:"Accuracy:
+              "},{color:"gray",extra:[{color:"white",text:"3.33 shots/s max*"}],italic:0b,text:"Fire
+              rate: "},{color:"gray",extra:[{color:"white",text:"3 s"}],italic:0b,text:"Reload
+              time: "},{color:"dark_gray",italic:0b,text:"Full damage nearby; 65% at
+              listed range"},{color:"dark_gray",italic:0b,text:"*Rate is cooldown limit;
+              input may be slower."}]'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_name: '"FN SCAR-17"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_gun":"scar17","rustfallcore:arsenal_rounds":0,"rustfallcore:arsenal_serial":"6fc24de3-172a-44b5-9e36-c174ab399a8e"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 56
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 3
+      '10':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:carrot_on_a_stick
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:weapon/m249"'
+            minecraft:unbreakable: '{}'
+            minecraft:lore: '[{color:"gold",italic:0b,text:"RUSTFALL  /  WEAPON STATS"},{color:"gray",extra:[{color:"white",text:"30
+              / 150"}],italic:0b,text:"Loaded: "},{color:"gray",extra:[{color:"white",text:"5.56"}],italic:0b,text:"Ammo:
+              "},{color:"gray",extra:[{color:"aqua",text:"Automatic"}],italic:0b,text:"Fire
+              mode: "},"",{color:"gray",extra:[{color:"red",text:"2 HP"}],italic:0b,text:"Base
+              damage: "},{color:"gray",extra:[{color:"green",text:"160 blocks"}],italic:0b,text:"Effective
+              range: "},{color:"gray",extra:[{color:"green",text:"Moderate"}],italic:0b,text:"Accuracy:
+              "},{color:"gray",extra:[{color:"white",text:"6.67 shots/s max*"}],italic:0b,text:"Fire
+              rate: "},{color:"gray",extra:[{color:"white",text:"12 s"}],italic:0b,text:"Reload
+              time: "},{color:"dark_gray",italic:0b,text:"Full damage through listed
+              range; falloff beyond."},{color:"dark_gray",italic:0b,text:"*Rate is cooldown
+              limit; input may be slower."}]'
+            minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers","minecraft:unbreakable"]}'
+            minecraft:custom_name: '"FN M249 Minimi"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_gun":"m249","rustfallcore:arsenal_rounds":30,"rustfallcore:arsenal_serial":"a330100f-6c50-47ac-aed8-898bd2979b30"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 64
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 6
+  - name: '&6&lAmmunition Dealer'
+    recipes:
+      '1':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 32
+          components:
+            minecraft:item_model: '"rustfall:ammo/9mm"'
+            minecraft:custom_name: '"9mm"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_ammo":"9mm"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+      '2':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 32
+          components:
+            minecraft:item_model: '"rustfall:ammo/762x39"'
+            minecraft:custom_name: '"7.62×39"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_ammo":"762x39"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 4
+      '3':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 32
+          components:
+            minecraft:item_model: '"rustfall:ammo/556"'
+            minecraft:custom_name: '"5.56"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_ammo":"556"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 8
+      '4':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 16
+          components:
+            minecraft:item_model: '"rustfall:ammo/762x51"'
+            minecraft:custom_name: '"7.62×51"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_ammo":"762x51"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 9
+      '5':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 16
+          components:
+            minecraft:item_model: '"rustfall:ammo/12g"'
+            minecraft:custom_name: '"12 Gauge Shells"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_ammo":"12g"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 16
+      '6':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 8
+          components:
+            minecraft:item_model: '"rustfall:ammo/warhead"'
+            minecraft:max_stack_size: '8'
+            minecraft:custom_name: '"Anti-personnel warhead"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_ammo":"warhead"}}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 26
+        item2:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 2
+      '7':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:arrow
+          count: 64
+        item1:
+          DataVersion: 4671
+          id: minecraft:string
+          count: 4
+        item2:
+          DataVersion: 4671
+          id: minecraft:paper
+          count: 1
+          components:
+            minecraft:item_model: '"rustfall:ammo/warhead"'
+            minecraft:max_stack_size: '8'
+            minecraft:custom_name: '"Anti-personnel warhead"'
+            minecraft:custom_data: '{PublicBukkitValues:{"rustfallcore:arsenal_ammo":"warhead"}}'
+  - name: '&dEnchantment Archivist'
+    recipes:
+      '1':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:efficiency":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+      '2':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:efficiency":3}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 4
+      '3':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:efficiency":5}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 5
+      '4':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:feather_falling":3}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 6
+      '5':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:feather_falling":4}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 8
+      '6':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:fire_aspect":1}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 10
+      '7':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:blast_protection":1}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 8
+      '8':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:blast_protection":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 9
+      '9':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:fire_protection":1}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 6
+      '10':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:fire_protection":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 7
+      '11':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:projectile_protection":1}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 9
+      '12':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:projectile_protection":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 10
+      '13':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:protection":1}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 5
+      '14':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:protection":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 6
+      '15':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:protection":3}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 7
+      '16':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:unbreaking":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 5
+      '17':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:unbreaking":3}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 7
+      '18':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:smite":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '19':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:flame":1}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+      '20':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:piercing":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 4
+      '21':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:punch":1}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 10
+      '22':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:punch":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 12
+      '23':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:sharpness":1}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+        item2:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 1
+      '24':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:sharpness":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+        item2:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3
+      '25':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:power":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 6
+      '26':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:knockback":1}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 5
+      '27':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:knockback":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 1
+        item2:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 4
+      '28':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:fortune":2}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 3
+        item2:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 2
+      '29':
+        resultItem:
+          DataVersion: 4671
+          id: minecraft:enchanted_book
+          count: 1
+          components:
+            minecraft:stored_enchantments: '{"minecraft:fortune":3}'
+        item1:
+          DataVersion: 4671
+          id: minecraft:emerald
+          count: 6
+        item2:
+          DataVersion: 4671
+          id: minecraft:iron_ingot
+          count: 3

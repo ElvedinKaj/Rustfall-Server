@@ -1,0 +1,5 @@
+# Only overrides from WeaponsUltimate 1.1.0-RELEASE defaults. Merge these keys.
+permissions:
+  per-weapon: false
+crafting:
+  enabled: false
