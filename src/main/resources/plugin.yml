@@ -1,0 +1,12 @@
+name: RustfallCore
+version: 0.7.106
+main: rustfall.RustfallCore
+api-version: '1.21.11'
+softdepend: [BetterModel, WorldEdit, WorldGuard]
+commands:
+  rustfall:
+    description: Rustfall match lobby management
+    usage: /rustfall help
+permissions:
+  rustfall.admin:
+    default: op

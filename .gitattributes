@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.ogg binary
+*.bbmodel -text -merge
+/resource-pack/** -text

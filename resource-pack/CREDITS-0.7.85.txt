@@ -1,0 +1,3 @@
+FAMAS model and texture: Cold War from 1947-1991 v0.51 (rainforest), supplied archive.
+M1A scoped model and textures: ModernWeaponBundle_1.12_v1.9.0; model credit: Made by MadstonMagic, using Cubik Pro & Blockbench.
+Static model conversion and conservative optimization for Rustfall. Original creators retain their rights. Check source licenses and obtain any necessary permissions before redistribution.

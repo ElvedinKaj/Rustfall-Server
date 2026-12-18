@@ -1,0 +1,1 @@
+Private static adaptations of the user-supplied TaCZ base mod (tacz-neoforge-1.21.1-1.2.0-hotfix2.jar). Original geometry and texture art by the TaCZ creators. Existing Rustfall gameplay and overlay art retained; no mod code, animations, or weapon stats imported. Check the upstream asset license and obtain permission before sharing modified assets.

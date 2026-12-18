@@ -1,0 +1,1 @@
+{"ambientocclusion":false,"textures":{"puff":"rustfall:item/projectile/violet_smoke","particle":"rustfall:item/projectile/violet_smoke"},"elements":[{"from":[0,0,7.99],"to":[16,16,8.01],"faces":{"north":{"uv":[0,0,16,16],"texture":"#puff"},"south":{"uv":[0,0,16,16],"texture":"#puff"}}}]}

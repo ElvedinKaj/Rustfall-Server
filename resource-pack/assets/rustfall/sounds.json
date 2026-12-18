@@ -1,0 +1,34 @@
+{
+  "guardian.gunshot": {
+    "sounds": [
+      {
+        "name": "rustfall:guardian/gunshot",
+        "stream": false
+      }
+    ]
+  },
+  "guardian.alarm": {
+    "sounds": [
+      {
+        "name": "rustfall:guardian/alarm",
+        "stream": false
+      }
+    ]
+  },
+  "grenadier.launch": {
+    "sounds": [
+      {
+        "name": "rustfall:grenadier/launch",
+        "stream": false
+      }
+    ]
+  },
+  "glock17.gunshot": {
+    "sounds": [
+      {
+        "name": "rustfall:glock17/gunshot",
+        "stream": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+name: Rustfall checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Validate pack metadata, models and JSON
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json
+          pack = Path("resource-pack")
+          models = list(Path("models").glob("*.bbmodel"))
+          if not models:
+              raise ValueError("Missing BetterModel sources")
+          for path in [pack / "pack.mcmeta", *pack.rglob("*.json"), *models]:
+              try:
+                  json.loads(path.read_text(encoding="utf-8-sig"))
+              except ValueError as exc:
+                  raise ValueError(f"{path}: {exc}") from exc
+          PY
+      - name: Compile RustfallCore
+        run: mvn -B -ntp clean package
+      - name: Run gameplay checks
+        run: java -cp target/classes:target/test-classes rustfall.GameplayChecks
+      - name: Compile local build tools
+        run: javac -d target/tools tools/*.java

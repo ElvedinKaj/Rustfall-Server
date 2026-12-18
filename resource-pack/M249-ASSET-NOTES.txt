@@ -1,0 +1,2 @@
+Visual model adapted from the user-supplied M249 Pointblank extension (pointblank-cg_m249): https://www.curseforge.com/minecraft/mc-addons/m249-pointblank
+Original geometry and texture artwork belong to their respective creator(s). Static conversion for Rustfall / Java 1.21.11. FDE recoloring and Rustfall ACOG integration. Original add-on animations and mod code are not included. Check upstream permissions before public redistribution.

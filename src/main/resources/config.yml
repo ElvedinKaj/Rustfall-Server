@@ -1,0 +1,119 @@
+enabled: false
+running: false
+countdown-seconds: 10
+ignore-spectators: true
+teams:
+  red:
+    id: red
+  blue:
+    id: blue
+music:
+  main:
+    enabled: false
+    sound: minecraft:music_disc.cat
+    volume: 1.0
+    seconds: 185
+  red:
+    enabled: false
+    sound: minecraft:music_disc.cat
+    volume: 1.0
+    seconds: 185
+  blue:
+    enabled: false
+    sound: minecraft:music_disc.cat
+    volume: 1.0
+    seconds: 185
+
+prospektor:
+  health: 350
+  damage: 10
+  damage-mode: projectile
+  accuracy: 70
+  knockback: 0.35
+  radius: 16
+  range: 22
+  interval: 14
+  magazine: 6
+  reload: 30
+  retreat: 6
+  preferred: 10
+  pace: 1.0
+  rolls: 1
+  rollcooldown: 140
+  custom-model: true
+  completed: false
+
+# Additional independent ranged-soldier encounters.
+enemies:
+  prospektor_guard:
+    display-name: Prospektor
+    model-id: prospektor_guard
+    health: 400
+    damage: 2
+    damage-mode: projectile
+    accuracy: 60
+    knockback: 0.30
+    radius: 16
+    range: 22
+    interval: 6
+    magazine: 24
+    reload: 80
+    retreat: 7
+    preferred: 11
+    pace: 0.95
+    rolls: 1
+    rollcooldown: 160
+    custom-model: true
+    completed: false
+
+# Server-wide fuel-backed furnace acceleration.
+instant-smelt:
+  enabled: true
+
+# Cosmetic accessories, not armor mechanics.
+tactical-armor:
+  backpacks: true
+  # Own 3D rig is shown by default using the core shader. Explicit per-player false disables it.
+  self-view: {}
+
+# Trader system is opt-in. Assign WorldGuard region in-game before enabling.
+trader:
+  enabled: false
+  region: trader_hub
+  label-name: Trader Outpost
+  label-range: 500
+  label-scale: 5
+  combat-duration: 30
+
+# Bonus currency drops for opposing-team player kills during active matches.
+pvp-loot:
+  enabled: true
+  iron-min: 12
+  iron-max: 22
+  emerald-min: 1
+  emerald-max: 2
+  emerald-chance: 50
+  cooldown-seconds: 120
+
+match:
+  pvp-grace-seconds: 900
+
+
+# Player vs player only. Restart after editing. Leave existing match and enemy settings in place.
+firearm-pvp:
+  # Scales raw bullet damage gradually above 15 armor points. Set to 1.0 for no compensation.
+  # Armor, toughness, blocking and Protection still apply. RPG-7 is excluded from this adjustment.
+  heavy-armor-multiplier: 1.44
+  # Per-weapon multiplier before vanilla mitigation. 1.0 is full base damage and 0 disables PvP damage.
+  multipliers:
+    glock17: 0.42
+    akm: 0.352
+    m4a1: 0.425
+    g36: 0.466
+    famas: 0.54
+    scar17: 0.51
+    m249: 0.40
+    m1a: 0.675
+    svd: 0.69
+    m1014: 0.50
+    rpg7: 1.0

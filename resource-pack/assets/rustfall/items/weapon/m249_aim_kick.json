@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:display_context","cases":[{"when":["firstperson_righthand","firstperson_lefthand"],"model":{"type":"minecraft:model","model":"rustfall:ads/acog"}}],"fallback":{"type":"minecraft:model","model":"rustfall:weapon/m249"}},"hand_animation_on_swap":false,"swap_animation_scale":0.0}
